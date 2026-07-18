@@ -1,0 +1,18 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- 浅色主题色板 -->
+    <SolidColorBrush x:Key="BackgroundBrush" Color="#F5F0E8"/>
+    <SolidColorBrush x:Key="SurfaceBrush" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="TextPrimaryBrush" Color="#2D2D3F"/>
+    <SolidColorBrush x:Key="TextSecondaryBrush" Color="#707088"/>
+    <SolidColorBrush x:Key="AccentBrush" Color="#5B55E0"/>
+    <SolidColorBrush x:Key="BorderBrush" Color="#D0D0E0"/>
+    <SolidColorBrush x:Key="HoverBrush" Color="#EAE8F5"/>
+
+    <!-- 呼吸圆圈颜色 -->
+    <SolidColorBrush x:Key="CircleInnerBrush" Color="#7B75F0"/>
+    <SolidColorBrush x:Key="CircleOuterBrush" Color="#B0ACFF"/>
+    <SolidColorBrush x:Key="CircleGlowColor" Color="#5B55E0"/>
+
+</ResourceDictionary>

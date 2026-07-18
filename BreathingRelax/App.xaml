@@ -1,0 +1,21 @@
+<Application x:Class="BreathingRelax.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:converters="clr-namespace:BreathingRelax.Converters">
+    <Application.Resources>
+        <ResourceDictionary>
+            <!-- 主题样式 -->
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Resources/Styles/CommonStyles.xaml"/>
+                <ResourceDictionary Source="Resources/Styles/DarkTheme.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+
+            <!-- 全局转换器 -->
+            <converters:BoolToVisibilityConverter x:Key="BoolToVisibility"/>
+            <converters:InverseBoolConverter x:Key="InverseBool"/>
+            <converters:PhaseToDisplayTextConverter x:Key="PhaseToDisplayText"/>
+            <converters:PhaseToColorConverter x:Key="PhaseToColor"/>
+            <converters:SecondsToTimeConverter x:Key="SecondsToTime"/>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
